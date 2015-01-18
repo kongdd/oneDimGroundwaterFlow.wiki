@@ -76,7 +76,7 @@ plot_Data=Result(:,timeID);
 plot(x,plot_Data,'linewidth',1.5)
 legend({'t=   0','t=   1','t=   5','t=  10','t=  20','t=  40','t= 100'})
 ```  
-![alt figure1](oneDimGroundWaterFlow/Het_figure1.2.png)
+![alt figure1](../oneDimGroundWaterFlow/Het_figure1.2.png)
 
 2.Test the program for patch- heterogeneous T field, which comprises a two-zone T field with a fivefold difference in transmissivity (T1=5T2, T1=0.01m2s-1, T2=0.002m2s-1 ; or, T1=0.2T2, T1=0.002m2s-1, T2=0.01m2s-1) and an interface in the middle of the domain.
     非均质情况下一维地下水运动
